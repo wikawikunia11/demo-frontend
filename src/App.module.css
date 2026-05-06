@@ -1,0 +1,9 @@
+.app {
+    padding: 32px;
+}
+
+.layout {
+    display: flex;
+    gap: 32px;
+    align-items: flex-start;
+}
